@@ -20,6 +20,9 @@ DOMAIN-SUFFIX,hidns.co
 DOMAIN-SUFFIX,fafaka.shop
 DOMAIN-KEYWORD,epicgames.com
 DOMAIN-KEYWORD,ottiptv.cc
+DOMAIN-SUFFIX,cdn.ttvb.eu.org
+DOMAIN-SUFFIX,cloudflare-cn.com
+DOMAIN-SUFFIX,cloudflare.com
 #校园网联合镜像站
 DOMAIN-SUFFIX,cernet.edu.cn
 #国内网络直播转换
